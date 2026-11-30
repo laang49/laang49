@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:1f6feb&height=220&section=header&text=Артём%20Интулов&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20QA%20Automation%20%7C%20Linux%20%7C%20Docker&descAlignY=55&descAlign=50&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:1f6feb&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20QA%20Automation%20%7C%20Linux%20%7C%20Docker&descAlignY=55&descAlign=50&descSize=18" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-@matellabt-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/matellabt)
+[![Telegram](https://img.shields.io/badge/Telegram-@glamywatafuck-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/glamywatafuck)
 [![Email](https://img.shields.io/badge/Email-hollikandphenix-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hollikandphenix@gmail.com)
 [![Location](https://img.shields.io/badge/Москва-Россия-blue?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -122,7 +122,7 @@ me.say_hi()
 
 ### 📫 Связаться со мной
 
-[![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/matellabt)
+[![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/glamywatafuck)
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hollikandphenix@gmail.com)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/laang49)
 
