@@ -42,11 +42,11 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=laang49&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&locale=ru"/>
-    <img height="140" src="https://github-readme-stats.vercel.app/api?username=laang49&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true&locale=ru" alt="GitHub Stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-kohl-six-87.vercel.app/api?username=laang49&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&locale=ru"/>
+    <img height="140" src="https://github-readme-stats-kohl-six-87.vercel.app/api?username=laang49&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true&locale=ru" alt="GitHub Stats"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=laang49&layout=compact&langs_count=6&theme=github_dark&hide_border=true&locale=ru"/>
-    <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laang49&layout=compact&langs_count=6&theme=default&hide_border=true&locale=ru" alt="Top Languages"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-kohl-six-87.vercel.app/api/top-langs/?username=laang49&layout=compact&langs_count=6&theme=github_dark&hide_border=true&locale=ru"/>
+    <img height="140" src="https://github-readme-stats-kohl-six-87.vercel.app/api/top-langs/?username=laang49&layout=compact&langs_count=6&theme=default&hide_border=true&locale=ru" alt="Top Languages"/>
   </picture>
 </p>
